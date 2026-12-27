@@ -1,0 +1,106 @@
+WORKORA TASK KIT
+Java Development - Task 6 of 7: Student Records with JDBC
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build Roll Book, a Java program that keeps student records in a
+database. It connects through JDBC, makes the students table and adds the 20
+sample students on its first run, and lets you list, find, search, add,
+update and delete students, with a PreparedStatement for every query and
+try-with-resources closing everything it opens.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 6-roll-book-guide.pdf
+    What you will build, what JDBC and a driver are, getting the SQLite
+    driver, the database URL, the students table, a query step by step, why
+    a value never goes into the SQL text, closing with try-with-resources, a
+    transaction for the first setup, MySQL and keeping the password out of
+    the code, step-by-step help for every TODO, GitHub and the README.
+- starter/
+    The project to build on: Database.java (connecting and the first setup,
+    TODOs 1 and 2), StudentDao.java (every query, TODOs 3 to 8),
+    Student.java and RollBook.java (done), the java_students_seed_v1 folder
+    (the task's download, unzipped: the table designs and the 20 sample
+    students), Check.java and README.md.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 6-roll-book-guide.pdf up to "Get the starter running".
+2.  Save the SQLite JDBC driver in lib, build the starter and run the
+    checks: 1 of the 13 checks passes at the start.
+3.  Write connect and the first setup in Database.java (TODOs 1 and 2): the
+    first run makes school.db.
+4.  Write the queries in StudentDao.java (TODOs 3 to 8), and work through
+    the test plan.
+5.  Fill in README.md with the table design and the setup steps, and push
+    the project to GitHub, with no password in it.
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link, with the code and a README that has the table
+  design and the setup steps.
+- Make your GitHub repository public, then open the link in a private
+  (incognito) window before you submit. If GitHub shows "404", the reviewer
+  cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] java -cp "out;lib/*" Check passes all 13 checks.
+[ ] Every query is a PreparedStatement; connections and statements are
+    closed by try-with-resources.
+[ ] Students can be listed, added, updated and deleted, and the changes stay
+    after a restart.
+[ ] The README has the table design and the setup steps, and no password is
+    in the repository.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- The Java Tutorials: JDBC Basics
+    https://docs.oracle.com/javase/tutorial/jdbc/basics/index.html
+    Connecting, running statements, reading what comes back, and
+    SQLException, step by step.
+- The Java Tutorials: Using Prepared Statements
+    https://docs.oracle.com/javase/tutorial/jdbc/basics/prepared.html
+    A ? for each value, set with setString or setInt before the statement
+    runs.
+- The Java Tutorials: The try-with-resources Statement
+    https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html
+    Closing what a block opened, the last one first, even when an exception
+    leaves the block.
+- The Java Tutorials: Using Transactions
+    https://docs.oracle.com/javase/tutorial/jdbc/basics/transactions.html
+    setAutoCommit(false), commit and rollback: several statements that count
+    as one.
+- Java API: PreparedStatement
+    https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/PreparedStatement.html
+    setString, setInt, setDouble, executeQuery and executeUpdate.
+- Maven Central: SQLite JDBC 3.54.1.0
+    https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.54.1.0/
+    The folder with sqlite-jdbc-3.54.1.0.jar, the one file you download
+    (about 12 MB).
+- MySQL Connector/J downloads
+    https://dev.mysql.com/downloads/connector/j/
+    The MySQL driver, if you use MySQL: Platform Independent is the .jar, in
+    a ZIP.
+- dev.java: Learn Java
+    https://dev.java/learn/
+    Oracle's own tutorials, from the first program to collections and
+    streams.
+
+PLEASE NOTE
+-----------
+- You need a JDK, version 17 or newer (the guide shows how to install one).
+- The program needs one more file, the SQLite JDBC driver: one jar of about
+  12 MB from Maven Central, which the guide names. SQLite itself needs no
+  install: the whole database is one file.
+- The java_students_seed_v1 folder is the task's download, unzipped, file
+  for file. The students in it are made up.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

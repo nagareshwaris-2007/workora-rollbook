@@ -1,0 +1,19 @@
+# What javac makes: anyone can build it again from the .java files
+out/
+*.class
+
+# Files the check program makes while it runs
+check-temp-*
+
+# The JDBC driver, which each person downloads (the README says how)
+lib/
+
+# The database the program makes on its first run
+school.db
+
+# Editor and system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
